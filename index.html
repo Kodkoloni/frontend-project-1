@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kodkoloni Yazılım | Profesyonel Web Geliştirme</title>
+
+    <!-- ! Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- ! Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+
+    <!-- ! Fontawesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />    
+
+    <!-- ! External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Kodkoloni<span class="highlight">Yazılım</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Ana Sayfa</a></li>
+                <li><a href="#about" class="nav-link">Hakkımızda</a></li>
+                <li><a href="#skills" class="nav-link">Yetenekler</a></li>
+                <li><a href="#projects" class="nav-link">Projeler</a></li>
+                <li><a href="#experience" class="nav-link">Deneyim</a></li>
+                <li><a href="#contact" class="nav-link">İletişim</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Merhaba, Ben
+                    <span class="highlight animate">Kodkoloni Yazılım</span>
+                </h1>
+                <p class="hero-subtitle">Full Stack Web Developer</p>
+                <p class="hero-description">Modern ve kullanıcı dostu web çözümleri geliştiriyorum</p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <a href="#contact" class="cta-button">Benimle İletişime Geç</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span> Hakkımızda
+            </h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="img/img-01.jpg" alt="Kodkoloni Yazılım">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="lead-text">
+                        Kodkoloni Yazılım olarak, modern web teknolojileri ile kullanıcı odaklı, yenilikçi ve ölçeklenebilir çözümler sunuyoruz.
+                    </p>
+                    <p>
+                        Müşterilerimizin dijital varlıklarını güçlendirmek ve çevrimiçi başarılarına katkıda bulunmak için tutkuyla çalışıyoruz. Ekibimiz, en son teknolojileri kullanarak responsive, hızlı ve SEO uyumlu web siteleri geliştirmektedir.
+                    </p>
+                    <p>
+                        Frontend'den backend'e, tasarımdan geliştirmeye kadar tüm süreçleri profesyonelce yönetiyor ve müşterilerimize en iyi dijital deneyimi sunmayı hedefliyoruz.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="skills-wrapper">
+                    <div class="skills-left">
+                        <h2 class="section-title">
+                            <span class="title-number">02.</span> Yetenekler
+                        </h2>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <h6><i class="fab fa-html5"></i> HTML</h6>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <h6><i class="fab fa-css3-alt"></i> CSS</h6>
+                                    <span class="skill-percentage">60%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="60"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <h6><i class="fab fa-js"></i> Javascript</h6>
+                                    <span class="skill-percentage">40%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="40"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <h6><i class="fab fa-python"></i> Python</h6>
+                                    <span class="skill-percentage">50%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="50"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <h6><i class="fas fa-code"></i> Django</h6>
+                                    <span class="skill-percentage">35%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="35"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-right">
+                        <div class="description-card">
+                            <h3>Neden Beni Seçmelisiniz?</h3>
+                            <p>
+                                Modern web teknolojilerinde uzmanlaşmış bir ekip olarak, projelerinizi en yüksek kalitede teslim ediyoruz. Müşteri memnuniyeti odaklı yaklaşımımız ve sürekli gelişim ilkemiz sayesinde, işletmenize değer katacak dijital çözümler sunuyoruz.
+                            </p>
+                            <ul class="features-list">
+                                <li><i class="fas fa-check-circle"></i> Responsive ve Modern Tasarım</li>
+                                <li><i class="fas fa-check-circle"></i> SEO Optimizasyonu</li>
+                                <li><i class="fas fa-check-circle"></i> Hızlı ve Güvenli Kodlama</li>
+                                <li><i class="fas fa-check-circle"></i> 7/24 Teknik Destek</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-number">03.</span> Projeler
+                </h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="img/img-02.jpg" alt="Proje 1">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h4>E-Ticaret Platformu</h4>
+                                    <p>Modern ve kullanıcı dostu alışveriş deneyimi</p>
+                                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="img/img-03.jpg" alt="Proje 2">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h4>Kurumsal Web Sitesi</h4>
+                                    <p>Profesyonel kurumsal kimlik ve içerik yönetimi</p>
+                                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="img/img-04.jpg" alt="Proje 3">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h4>Portföy Web Sitesi</h4>
+                                    <p>Yaratıcı ve etkileyici kişisel marka sunumu</p>
+                                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="img/img-02.jpg" alt="Proje 4">
+                            <div class="project-overlay">
+                                <div class="project-info">
+                                    <h4>Blog Platformu</h4>
+                                    <p>İçerik odaklı modern blog tasarımı</p>
+                                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-number">04.</span> Deneyim Ve Eğitim
+                </h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2018-2019</div>
+                        <div class="timeline-content">
+                            <h4>Front End Developer</h4>
+                            <p class="timeline-company">Kodkoloni Yazılım Akademi</p>
+                            <p>Modern web teknolojileri kullanarak kullanıcı arayüzleri geliştirdim. HTML5, CSS3, JavaScript ve React framework'ü ile responsive ve interaktif web uygulamaları oluşturdum. UI/UX prensiplerine uygun, kullanıcı dostu arayüzler tasarlayarak müşteri memnuniyetini artırdım.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2019-2023</div>
+                        <div class="timeline-content">
+                            <h4>Full Stack Web Developer</h4>
+                            <p class="timeline-company">Kodkoloni Yazılım</p>
+                            <p>Frontend ve backend teknolojilerini kullanarak kapsamlı web uygulamaları geliştirdim. Python Django framework'ü ile RESTful API'ler tasarladım, veritabanı yönetimi ve optimizasyonu yaptım. Ekip liderliği rolünde projeler yönettim ve mentorluk sağladım.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Pricing Section -->
+        <section class="section pricing-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-number">05.</span> Maliyet Hesaplama
+                </h2>
+                <div class="pricing-calculator">
+                    <div class="calculator-item">
+                        <label><i class="fas fa-laptop-code"></i> Konsept</label>
+                        <select class="calculator-select">
+                            <option value="kurumsal">Kurumsal</option>
+                            <option value="bireysel">Bireysel</option>
+                            <option value="eticaret">E-Ticaret</option>
+                            <option value="blog">Blog</option>
+                        </select>
+                    </div>
+                    <div class="calculator-item">
+                        <label><i class="fas fa-cog"></i> Yönetici Paneli</label>
+                        <select class="calculator-select">
+                            <option value="temel">Temel</option>
+                            <option value="orta">Orta Seviye</option>
+                            <option value="gelismis">Gelişmiş</option>
+                            <option value="yok">Gerekmiyor</option>
+                        </select>
+                    </div>
+                    <div class="calculator-item">
+                        <label><i class="fas fa-palette"></i> Tasarım</label>
+                        <select class="calculator-select">
+                            <option value="sade">Sade</option>
+                            <option value="modern">Modern</option>
+                            <option value="premium">Premium</option>
+                            <option value="ozel">Özel Tasarım</option>
+                        </select>
+                    </div>
+                    <div class="calculator-item">
+                        <button class="calculate-btn"><i class="fas fa-calculator"></i> Hesapla</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-number">06.</span> İletişim
+                </h2>
+                <div class="contact-wrapper">
+                    <div class="contact-form">
+                        <form>
+                            <div class="form-group">
+                                <label><i class="fas fa-user"></i> İsim</label>
+                                <input type="text" placeholder="Adınızı giriniz" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-phone"></i> Telefon</label>
+                                <input type="tel" placeholder="Telefon numaranız" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-envelope"></i> E-posta</label>
+                                <input type="email" placeholder="E-posta adresiniz" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-message"></i> Mesaj</label>
+                                <textarea placeholder="Mesajınızı giriniz" rows="5" class="form-input"></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-paper-plane"></i> Gönder
+                            </button>
+                        </form>
+                    </div>
+                    <div class="contact-map">
+                        <div class="map-wrapper">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12048.347003494864!2d28.874887!3d40.9795812!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cabd361d9f2bcd%3A0x109cda61c48e4b76!2sKodkoloni%20Yaz%C4%B1l%C4%B1m%20Akademi!5e0!3m2!1str!2str!4v1691343651271!5m2!1str!2str" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h5>Adres</h5>
+                                    <p>Kodkoloni Yazılım Akademi, İstanbul</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h5>E-posta</h5>
+                                    <p>info@kodkoloniyazilim.com</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h5>Telefon</h5>
+                                    <p>+90 XXX XXX XX XX</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Kodkoloni<span class="highlight">Yazılım</span></h3>
+                    <p>Profesyonel web çözümleri ile dijital geleceğinizi inşa ediyoruz.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kodkoloni Yazılım. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Smooth Scroll Script -->
+    <script>
+        // Smooth scroll için navigation linkleri
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Navbar background on scroll
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Skill bar animation on scroll
+        const skillBars = document.querySelectorAll('.skill-progress');
+        const animateSkills = () => {
+            skillBars.forEach(bar => {
+                const rect = bar.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    const progress = bar.getAttribute('data-progress');
+                    bar.style.width = progress + '%';
+                }
+            });
+        };
+
+        window.addEventListener('scroll', animateSkills);
+        window.addEventListener('load', animateSkills);
+    </script>
+
+    <!-- ! External JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+</body>
+</html>
